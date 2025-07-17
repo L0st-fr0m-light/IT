@@ -1,0 +1,267 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.preview__header {
+    font-size: 12px;
+    height: 54px;
+    background-color: #262626;
+    z-index: 100;
+    line-height: 54px;
+    margin-bottom: 1px;
+}
+
+.top{
+  gap: 10px;
+  display: flex;
+  align-items: stretch;
+}
+
+.slinks i{
+  display: inline-flex;
+  gap: 10px;
+  vertical-align: middle;
+  font-size: 25px;
+  padding: 5px;
+}
+
+#Organic{
+  display:block ;
+  text-align: center;
+}
+
+.img {
+  border-radius: 50%;
+}
+
+.details{
+  display: flex;
+  text-align: right;
+}
+
+.details p{
+  margin: -10px;
+  padding: 0;
+}
+
+.address{
+  font-weight: lighter;
+  color: grey;
+}
+
+.phone{
+  font-family: "Arial", sans-serif;
+  font-weight: 530;
+  font-size: 40px;
+  color: rgb(189, 204, 65);
+}
+
+.phonefront{
+  color: #ffa800;
+}
+
+.slinks,
+.image,
+.details{
+  display: inline-block;
+  justify-content: flex-start;
+  margin: 10px;
+  width: 30%;
+  min-height: 100px;
+  box-sizing: border-box;
+}
+
+hr{
+  height: fit-content;
+  background-color: white;
+}
+
+.dropdown{
+  text-align: center;
+  display: block;
+  border: none;
+}
+
+.banner{
+  width: 100% auto;
+  margin-left: -10px;
+  padding-left: 40px;
+  padding-right: -10px;
+  margin-top: -10px;
+  height: 400px;
+  background-image: url(Images/img_slider-01.jpg);
+  background-size: cover;
+  background-repeat: none;
+  background-position: center;
+  padding: 100px 200px;
+  position: relative;
+  text-align: center;
+}
+
+.textbanner1{
+  display: inline-block;
+  background-color: white, 0.7;
+}
+
+.p1{
+  color: green;
+  font-size: 60px;
+  font-weight: 60px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.p2{
+  color: grey;
+  font-style: italic;
+  font-size: 14px;
+  max-width: 640px;
+  display: inline-block;
+  margin-bottom: 54px;
+}
+
+.bannerbtn{
+  margin-top: 20px;
+  padding: 20px 90px;
+  color: white;
+  background-color: orange;
+  border-radius: 50px;
+  box-shadow: #262626;
+  transition: background-color 0.25s;
+  cursor: pointer;
+}
+
+.bannerbtn:hover{
+  background-color: slategrey;
+}
+
+.imaglinks{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.imaglinksImage{
+  display: flex;
+}
+
+.Par2{
+  text-align: center;
+  display: block;
+  font-weight: lighter;
+  margin-top: 100px;
+}
+
+.p1a{
+  font-size: 40px;
+  font-weight: 12;
+  color: #909e1a;
+  font-display: auto;
+}
+
+.p2a{
+  color: silver;
+  font-style: italic;
+  font-size: 14px;
+  max-width: 640px;
+  display: inline-block;
+  margin-bottom: 54px;
+}
+
+.text{
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  align-items: center;
+}
+
+.textLimage{
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.textRimage{
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+}
+
+.texth3{
+  font-weight: 100;
+  text-align: center;
+}
+.textimg{
+  background-color: white;
+}
+
+.textp{
+  color: silver;
+  font-size: 14px;
+  justify-content: flex-start;
+}
+
+.ad{
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.ad a{
+  max-width: 180px;
+  flex: 0 1 auto;
+}
+
+.ad img{
+  width: 110%;
+  display: block;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .ad {
+    justify-content: center;
+  }
+  .ad a {
+    flex: 0 1 45%; /* 2 per row with small margin */
+    max-width: none;
+  }
+}
+
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.team-member {
+  width: 200px;
+}
+
+.team-member img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.team-member h3 {
+  margin: 10px 0 5px;
+}
+
+.team-member p {
+  margin: 0 0 10px;
+  color: gray;
+}
+
+.social-icons i {
+  margin: 0 5px;
+  cursor: pointer;
+}
