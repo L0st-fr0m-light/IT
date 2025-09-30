@@ -1,0 +1,27 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#countLabel{
+    display:block;
+    font-size: 10em;
+    text-align: center;
+}
+
+#btncontainer{
+    text-align: center;
+}
+
+.button{
+    padding: 10px 20px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.button:hover{
+    background-color: grey;
+}
