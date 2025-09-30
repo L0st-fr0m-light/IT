@@ -1,0 +1,33 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aqua;
+
+}
+
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+.Same-line{
+    display: inline;
+    margin-right: 10px;
+}
+
+#toDo{
+    display: inline;
+    font-size: 20px;
+    width: 97%;
+    background-color: aqua;
+    border-color: aqua;
+    white-space: wrap;
+}
+
+.mybtn{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    background-color: black;
+    color: wheat;
+    
+}

@@ -1,0 +1,32 @@
+body{
+    background-color: white;
+}
+
+h1{
+    text-align: center;
+}
+
+.computer_choice{
+    
+}
+
+.choices{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.rck{
+    width: 150px;
+    height: 150px;
+}
+
+.paPer{
+    width: 150px;
+    height: 150px;
+}
+
+.sizors{
+    width: 150px;
+    height: 150px;
+}

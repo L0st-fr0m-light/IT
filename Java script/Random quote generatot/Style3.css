@@ -1,0 +1,54 @@
+body{
+    background-color: grey;
+}
+
+.tag{
+    display: block;
+    text-align: center;
+    background-color: black;
+    color: darkgray;
+    margin-bottom: 0em;
+    margin-left: 0em;
+    margin-right: 0em;
+}
+
+.header{
+    text-align: center;
+    font-size: 30px;
+}
+
+#Quotes{
+    text-align: center;
+    display: block;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: whitesmoke;
+    color: black;
+    margin-bottom: 1em;
+    font-weight: bold;
+    font-size: 1.5em;
+}
+
+.back{
+    margin: 1px 160px;
+    padding-bottom: 1ch;
+    margin-bottom: 20px;
+}
+
+.btn{
+    text-align: center;
+}
+
+#btn{
+    color: lightgray;
+    background-color: black;
+    padding: 20px 30px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-style: italic;
+    transition: background-color 0.25s;
+    font-weight: bold;
+}
+
+#btn:hover{
+    background-color: lightslategrey;
+}
